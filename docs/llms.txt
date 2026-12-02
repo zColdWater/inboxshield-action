@@ -2,8 +2,8 @@
 
 > Continuous SPF 10-lookup, DKIM, DMARC, MTA-STS, and BIMI email deliverability auditor for GitHub Actions.
 
-- Interactive 6-Phase Email DNS Workbench & DMARC Simulator: https://inbox-checker.appwrite.network/?ref=llms-inboxshield-action
-- SPF Flattener Tool: https://inbox-checker.appwrite.network/spf-flattener?ref=llms-inboxshield-action
+- Interactive 6-Phase Email DNS Workbench & DMARC Simulator: https://inbox.shipbastion.com/?ref=llms-inboxshield-action
+- SPF Flattener Tool: https://inbox.shipbastion.com/spf-flattener?ref=llms-inboxshield-action
 - GitHub Action Repository: https://github.com/zColdWater/inboxshield-action
-- Single-Domain Fix Unlock ($2 Launch Special, reg. $9): https://omnipulse-x402.appwrite.network/go/gumroad/inboxshield
-- OmniForge Complete Suite ($5 Launch Special, reg. $29): https://omnipulse-x402.appwrite.network/go/gumroad/launch-stack
+- Single-Domain Fix Unlock ($2 Launch Special, reg. $9): https://inbox.shipbastion.com/#pricing
+- OmniForge Complete Suite ($5 Launch Special, reg. $29): https://shipbastion.com/#pricing

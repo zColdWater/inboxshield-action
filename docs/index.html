@@ -14,12 +14,12 @@
     "name": "InboxShield GitHub Action & v7.0 Email Deliverability Workbench",
     "applicationCategory": "DeveloperApplication",
     "operatingSystem": "Linux, macOS, Windows, Web",
-    "url": "https://inbox-checker.appwrite.network",
+    "url": "https://inbox.shipbastion.com",
     "offers": {
       "@type": "Offer",
       "price": "2.00",
       "priceCurrency": "USD",
-      "url": "https://omnipulse-x402.appwrite.network/go/gumroad/inboxshield"
+      "url": "https://inbox.shipbastion.com/#pricing"
     }
   }
   </script>
@@ -40,20 +40,20 @@
     .card { background:var(--panel); border:1px solid var(--border); border-radius:12px; padding:20px; }
     footer { border-top:1px solid var(--border); padding:26px 0 40px; text-align:center; color:var(--muted); font-size:0.86rem; }
   </style>
-  <meta property="og:image" content="https://brand-checker.appwrite.network/assets/cover-inboxshield-2usd.png">
+  <meta property="og:image" content="https://brand.shipbastion.com/assets/cover-inboxshield-2usd.png">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="720">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://brand-checker.appwrite.network/assets/cover-inboxshield-2usd.png">
+  <meta name="twitter:image" content="https://brand.shipbastion.com/assets/cover-inboxshield-2usd.png">
 </head>
 <body>
   <header>
     <div class="wrap nav">
       <strong style="color:#fff;">InboxShield Action (@v1)</strong>
       <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap;">
-        <a href="https://inbox-checker.appwrite.network/?ref=pages-inboxshield-action" rel="noopener">6-Phase DNS Workbench</a>
+        <a href="https://inbox.shipbastion.com/?ref=pages-inboxshield-action" rel="noopener">6-Phase DNS Workbench</a>
         <a href="https://github.com/zColdWater/inboxshield-action" rel="noopener">GitHub Repo</a>
-        <a class="btn" href="https://omnipulse-x402.appwrite.network/go/gumroad/inboxshield" rel="noopener">Unlock Exact DNS Fix ($2 ~~$9~~)</a>
+        <a class="btn" href="https://inbox.shipbastion.com/#pricing" rel="noopener">Unlock Exact DNS Fix ($2 ~~$9~~)</a>
       </div>
     </div>
   </header>
@@ -67,12 +67,12 @@
       <button type="submit" style="padding:10px 18px;border-radius:7px;border:0;background:#10b981;color:#052e16;font-weight:700;font-size:14.5px;cursor:pointer">Run Free Email DNS Audit -></button>
     </form>
     <div id="heroQuickScoreResult" style="display:none"></div>
-    <pre style="margin:12px 0 0;font-size:12.5px">curl -fsSL https://inbox-checker.appwrite.network/cli.sh | sh -s -- stripe.com</pre>
+    <pre style="margin:12px 0 0;font-size:12.5px">curl -fsSL https://api.shipbastion.com/cli.sh | sh -s -- stripe.com</pre>
   </div>
       <p style="color:var(--muted);max-width:680px;margin:0 auto 24px;">Every new include in SPF brings your domain closer to RFC 7208's hard 10-lookup PermError ceiling. Audit MX, SPF trees, DKIM keys, and DMARC policies automatically in GitHub Actions.</p>
       <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
-        <a class="btn" href="https://inbox-checker.appwrite.network/?ref=pages-inboxshield-hero" rel="noopener">Run Free 6-Phase Domain Audit</a>
-        <a class="btn btn-sec" href="https://inbox-checker.appwrite.network/?domain=cnn.com&amp;ref=pages-inboxshield-sample" rel="noopener">Preview Live DMARC &amp; BIMI Trace</a>
+        <a class="btn" href="https://inbox.shipbastion.com/?ref=pages-inboxshield-hero" rel="noopener">Run Free 6-Phase Domain Audit</a>
+        <a class="btn btn-sec" href="https://inbox.shipbastion.com/?domain=cnn.com&amp;ref=pages-inboxshield-sample" rel="noopener">Preview Live DMARC &amp; BIMI Trace</a>
       </div>
       <pre>- uses: zColdWater/inboxshield-action@v1
   with:
@@ -97,9 +97,9 @@
   </main>
   <footer>
     <div class="wrap">
-      <a href="https://inbox-checker.appwrite.network/?ref=pages-inboxshield-footer">InboxShield Workbench</a> ·
-      <a href="https://brand-checker.appwrite.network/?ref=pages-inboxshield-footer">Free 78-TLD Domain Checker</a> ·
-      <a href="https://omnipulse-x402.appwrite.network/go/gumroad/launch-stack">Complete 3-in-1 Suite ($5)</a> ·
+      <a href="https://inbox.shipbastion.com/?ref=pages-inboxshield-footer">InboxShield Workbench</a> ·
+      <a href="https://brand.shipbastion.com/?ref=pages-inboxshield-footer">Free 78-TLD Domain Checker</a> ·
+      <a href="https://shipbastion.com/#pricing">Complete 3-in-1 Suite ($5)</a> ·
       <a href="./llms.txt">llms.txt</a>
     </div>
   </footer>
@@ -110,8 +110,8 @@
     function opTrack(ev, extra) {
       try {
         var payload = JSON.stringify(Object.assign({ site: "inboxshield-action", event: ev, path: location.pathname, ref: document.referrer || "", ts: Date.now() }, extra || {}));
-        if (navigator.sendBeacon) navigator.sendBeacon("https://omnipulse-x402.appwrite.network/v1/telemetry", payload);
-        else fetch("https://omnipulse-x402.appwrite.network/v1/telemetry", { method: "POST", body: payload, keepalive: true }).catch(function(){});
+        if (navigator.sendBeacon) navigator.sendBeacon("https://api.shipbastion.com/v1/telemetry", payload);
+        else fetch("https://api.shipbastion.com/v1/telemetry", { method: "POST", body: payload, keepalive: true }).catch(function(){});
       } catch (e) {}
     }
     window.__opTrack = opTrack;
@@ -125,7 +125,7 @@
         opTrack("scan", { target: raw, mode: "inline_quick_score" });
         box.style.display = "block";
         box.innerHTML = '<div style="padding:12px;color:#a7f3d0;font-size:13.5px;text-align:left">Running live 3-pillar audit (VibeShield Security + InboxShield DNS + CiteReady AI Search) on <strong>' + raw.replace(/[<>&"']/g, "") + '</strong>...</div>';
-        fetch("https://omnipulse-x402.appwrite.network/v1/quick-score?domain=" + encodeURIComponent(raw))
+        fetch("https://api.shipbastion.com/v1/quick-score?domain=" + encodeURIComponent(raw))
           .then(function(r){ return r.json(); })
           .then(function(data){
             if (!data || !data.ok || !data.engines) throw new Error("unavailable");
@@ -134,7 +134,7 @@
             var ib = data.engines.inboxshield || {};
             var cr = data.engines.citeready || {};
             var dom = String(data.domain || raw).replace(/[<>&"']/g, "");
-            var suiteUrl = "https://omnipulse-x402.appwrite.network/checkout?domain=" + encodeURIComponent(dom) + "&score=" + encodeURIComponent(ov.score) + "&issues=" + encodeURIComponent(ov.totalIssues) + "&ref=" + encodeURIComponent("inboxshield-action");
+            var suiteUrl = "https://shipbastion.com/#pricing?domain=" + encodeURIComponent(dom) + "&score=" + encodeURIComponent(ov.score) + "&issues=" + encodeURIComponent(ov.totalIssues) + "&ref=" + encodeURIComponent("inboxshield-action");
             opTrack("scan_complete", { target: dom, score: ov.score, issues: ov.totalIssues });
             box.innerHTML =
               '<div style="margin-top:12px;padding:14px;border-radius:8px;background:#080d14;border:1px solid #1f2937;text-align:left">' +
@@ -146,26 +146,26 @@
                   '<div style="padding:10px;border-radius:6px;background:#111827;border:1px solid #1f2937">' +
                     '<div style="color:#9ca3af">VibeShield Security</div>' +
                     '<div style="color:#fff;font-weight:700;font-size:15px;margin:3px 0">' + (v.score ?? "-") + '/100 (' + (v.grade || "-") + ') · ' + (v.issues ?? 0) + ' issues</div>' +
-                    '<a href="' + (v.reportUrl || "https://vibe-checker.appwrite.network/?url=" + encodeURIComponent(dom)) + '" target="_blank" rel="noopener">Full Report</a> · ' +
-                    '<a href="' + (v.checkoutUrl || "https://omnipulse-x402.appwrite.network/checkout/vibeshield?domain=" + encodeURIComponent(dom)) + '" rel="noopener" onclick="window.__opTrack && window.__opTrack(\'paywall_click\',{target:\'' + dom + '\',tier:\'vibeshield_2usd\'})" style="color:#4ade80;font-weight:700">Fix Pack ($2)</a>' +
+                    '<a href="' + (v.reportUrl || "https://shipbastion.com/?url=" + encodeURIComponent(dom)) + '" target="_blank" rel="noopener">Full Report</a> · ' +
+                    '<a href="' + (v.checkoutUrl || "https://shipbastion.com/#pricing?domain=" + encodeURIComponent(dom)) + '" rel="noopener" onclick="window.__opTrack && window.__opTrack(\'paywall_click\',{target:\'' + dom + '\',tier:\'vibeshield_2usd\'})" style="color:#4ade80;font-weight:700">Fix Pack ($2)</a>' +
                   '</div>' +
                   '<div style="padding:10px;border-radius:6px;background:#111827;border:1px solid #1f2937">' +
                     '<div style="color:#9ca3af">InboxShield Email DNS</div>' +
                     '<div style="color:#fff;font-weight:700;font-size:15px;margin:3px 0">' + (ib.score ?? "-") + '/100 (' + (ib.grade || "-") + ') · ' + (ib.issues ?? 0) + ' issues</div>' +
-                    '<a href="' + (ib.reportUrl || "https://inbox-checker.appwrite.network/?domain=" + encodeURIComponent(dom)) + '" target="_blank" rel="noopener">Full Report</a> · ' +
-                    '<a href="' + (ib.checkoutUrl || "https://omnipulse-x402.appwrite.network/checkout/inboxshield?domain=" + encodeURIComponent(dom)) + '" rel="noopener" onclick="window.__opTrack && window.__opTrack(\'paywall_click\',{target:\'' + dom + '\',tier:\'inboxshield_2usd\'})" style="color:#4ade80;font-weight:700">Fix Pack ($2)</a>' +
+                    '<a href="' + (ib.reportUrl || "https://inbox.shipbastion.com/?domain=" + encodeURIComponent(dom)) + '" target="_blank" rel="noopener">Full Report</a> · ' +
+                    '<a href="' + (ib.checkoutUrl || "https://inbox.shipbastion.com/#pricing?domain=" + encodeURIComponent(dom)) + '" rel="noopener" onclick="window.__opTrack && window.__opTrack(\'paywall_click\',{target:\'' + dom + '\',tier:\'inboxshield_2usd\'})" style="color:#4ade80;font-weight:700">Fix Pack ($2)</a>' +
                   '</div>' +
                   '<div style="padding:10px;border-radius:6px;background:#111827;border:1px solid #1f2937">' +
                     '<div style="color:#9ca3af">CiteReady AI Search</div>' +
                     '<div style="color:#fff;font-weight:700;font-size:15px;margin:3px 0">' + (cr.score ?? "-") + '/100 (' + (cr.grade || "-") + ') · ' + (cr.issues ?? 0) + ' issues</div>' +
-                    '<a href="' + (cr.reportUrl || "https://citeready-checker.appwrite.network/?url=" + encodeURIComponent(dom)) + '" target="_blank" rel="noopener">Full Report</a> · ' +
-                    '<a href="' + (cr.checkoutUrl || "https://omnipulse-x402.appwrite.network/checkout/citeready?domain=" + encodeURIComponent(dom)) + '" rel="noopener" onclick="window.__opTrack && window.__opTrack(\'paywall_click\',{target:\'' + dom + '\',tier:\'citeready_2usd\'})" style="color:#4ade80;font-weight:700">Fix Pack ($2)</a>' +
+                    '<a href="' + (cr.reportUrl || "https://cite.shipbastion.com/?url=" + encodeURIComponent(dom)) + '" target="_blank" rel="noopener">Full Report</a> · ' +
+                    '<a href="' + (cr.checkoutUrl || "https://cite.shipbastion.com/#pricing?domain=" + encodeURIComponent(dom)) + '" rel="noopener" onclick="window.__opTrack && window.__opTrack(\'paywall_click\',{target:\'' + dom + '\',tier:\'citeready_2usd\'})" style="color:#4ade80;font-weight:700">Fix Pack ($2)</a>' +
                   '</div>' +
                 '</div>' +
               '</div>';
           })
           .catch(function(){
-            window.open("https://vibe-checker.appwrite.network/?url=" + encodeURIComponent(raw), "_blank", "noopener");
+            window.open("https://shipbastion.com/?url=" + encodeURIComponent(raw), "_blank", "noopener");
           });
       });
     }

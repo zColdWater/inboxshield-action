@@ -10,11 +10,11 @@
   <meta property="og:title" content="Free GitHub Actions SPF, DKIM & DMARC Email DNS Drift Monitor Builder | InboxShield">
   <meta property="og:description" content="Generate a zero-dependency GitHub Actions workflow to monitor domain SPF 10-lookup limits, DKIM selectors, DMARC p=reject policies, and MX redundancy.">
   <meta property="og:url" content="https://zcoldwater.github.io/inboxshield-action/ci-email-dns-workflow-builder.html">
-  <meta property="og:image" content="https://brand-checker.appwrite.network/assets/cover-inboxshield-2usd.png">
+  <meta property="og:image" content="https://brand.shipbastion.com/assets/cover-inboxshield-2usd.png">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="720">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://brand-checker.appwrite.network/assets/cover-inboxshield-2usd.png">
+  <meta name="twitter:image" content="https://brand.shipbastion.com/assets/cover-inboxshield-2usd.png">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"GitHub Actions SPF / DKIM / DMARC Drift Monitor Builder","applicationCategory":"DeveloperApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://zcoldwater.github.io/inboxshield-action/ci-email-dns-workflow-builder.html"}</script>
   <style>
     :root{--bg:#f8fafc;--card:#ffffff;--ink:#0f172a;--muted:#475569;--line:#e2e8f0;--accent:#2563eb}
@@ -67,7 +67,7 @@
         <strong style="font-size:17px">Run an Instant Interactive Audit Before Adding to CI</strong>
         <p>Inspect every DNS record, crawler rule, and tailored copy-paste remediation ($2 Launch Special unlocks complete fix pack).</p>
       </div>
-      <a class="btn btn-primary" id="liveBtn" href="https://inbox-checker.appwrite.network" target="_blank" rel="noopener">Run Live 6-Phase Email DNS Audit -></a>
+      <a class="btn btn-primary" id="liveBtn" href="https://inbox.shipbastion.com" target="_blank" rel="noopener">Run Live 6-Phase Email DNS Audit -></a>
     </div>
   </div>
   <script>
@@ -75,8 +75,8 @@
     function opTrack(ev, extra) {
       try {
         var payload = JSON.stringify(Object.assign({ site: "inboxshield-action-gen", event: ev, path: location.pathname, ref: document.referrer || "", ts: Date.now() }, extra || {}));
-        if (navigator.sendBeacon) navigator.sendBeacon("https://omnipulse-x402.appwrite.network/v1/telemetry", payload);
-        else fetch("https://omnipulse-x402.appwrite.network/v1/telemetry", { method: "POST", body: payload, keepalive: true }).catch(function(){});
+        if (navigator.sendBeacon) navigator.sendBeacon("https://api.shipbastion.com/v1/telemetry", payload);
+        else fetch("https://api.shipbastion.com/v1/telemetry", { method: "POST", body: payload, keepalive: true }).catch(function(){});
       } catch (e) {}
     }
     function clean(v) { return (v || "example.com").trim().replace(/^https?:\/\//i, "").split("/")[0] || "example.com"; }
@@ -94,7 +94,7 @@
       var yml = "name: Pre-Deploy Audit\n\n" + onBlock + "\n\njobs:\n  audit:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: zColdWater/inboxshield-action@v1\n        with:\n          " + targetKey + ": '" + targetVal + "'\n          min-score: '" + sc + "'" + extraLine;
       document.getElementById("ymlOut").textContent = yml;
       var param = "zColdWater/inboxshield-action".indexOf("inboxshield") !== -1 ? "domain" : "url";
-      document.getElementById("liveBtn").href = "https://inbox-checker.appwrite.network/?" + param + "=" + encodeURIComponent(d);
+      document.getElementById("liveBtn").href = "https://inbox.shipbastion.com/?" + param + "=" + encodeURIComponent(d);
     }
     ["dom", "minScore", "dkim-selectors", "sched"].forEach(function(id){
       document.getElementById(id).addEventListener("input", update);

@@ -119,7 +119,7 @@ async function main() {
   if (bimi.some((t) => /v=BIMI1/i.test(t))) score += 5;
 
   score = Math.max(0, Math.min(100, score));
-  const fixUrl = `https://inbox-checker.appwrite.network/?domain=${encodeURIComponent(domain)}&ref=gh-inboxshield-action`;
+  const fixUrl = `https://inbox.shipbastion.com/?domain=${encodeURIComponent(domain)}&ref=gh-inboxshield-action`;
 
   console.log(`InboxShield Score for ${domain}: ${score}/100 | MX: ${mxCount} | SPF Lookups: ${spfInfo.count}/10 | DKIM: [${activeSelectors.join(", ") || "none"}] | DMARC: ${dmarcPolicy}`);
   for (const iss of issues) console.log(`  - ${iss}`);
